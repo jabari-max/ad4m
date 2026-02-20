@@ -31,7 +31,7 @@
     "find-process": "^1.4.7",
     "fs-extra": "^10.0.1",
     "get-port": "5.1.1",
-    "glob": "^7.2.0",
+    "glob": "^12.0.0",
     "graphql": "15.7.2",
     "graphql-ws": "5.12.0",
     "node-fetch": "2",
@@ -43,7 +43,7 @@
     "unzipper": "^0.10.11",
     "uuid": "^8.3.2",
     "wget-improved": "^3.3.0",
-    "ws": "8.13.0",
+    "ws": "8.17.1",
     "yargs": "^17.3.1"
   },
   "devDependencies": {
