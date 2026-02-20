@@ -36,7 +36,7 @@ cuda = ["kalosm/cuda"]
 deno_core = {version = "0.283.0", git = "https://github.com/coasys/deno_core.git", branch = "v8-dylib"  }
 deno_runtime = {version = "0.162.0", git = "https://github.com/coasys/deno.git", branch = "v8-dylib" }
 # deno_runtime = {version = "0.162.0", path = "../../deno/runtime"}
-tokio = { version = "1.25.0", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 url = "2.3.1"
 futures = "0.3.28"
 tokio-stream = { version = "0.1.12", features = ["sync"] }
@@ -74,7 +74,7 @@ coasys_juniper_graphql_transport_ws = { version="0.4.0" }
 coasys_juniper_warp = { version="0.8.0", features = ["subscriptions"] }
 warp = "0.3"
 
-jsonwebtoken = "8.3.0"
+jsonwebtoken = "10.3.0"
 
 webbrowser = "0.8.12"
 
