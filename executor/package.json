@@ -70,12 +70,12 @@
     "aloedb-node": "^1.1.1",
     "async-mutex": "^0.3.2",
     "get-port": "5.1.1",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "json-stable-stringify": "^1.0.1",
     "linkedom": "^0.14.26",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "sha256": "^0.2.0",
-    "tmp": "^0.2.1",
+    "tmp": "^0.2.4",
     "uuid": "*"
   },
   "version": "0.10.1-release-candidate-2"
