@@ -18,7 +18,7 @@ graphql_client = "0.12.0"
 serde = "1.0.147"
 reqwest = { version = "0.11.20", features = ["blocking", "json", "native-tls"] }
 futures = "0.3"
-tokio = { version = "1.25.0", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 rustyline = "10"
 dirs = "4"
 chrono = { version = "0.4.38", features = ["serde"] }
