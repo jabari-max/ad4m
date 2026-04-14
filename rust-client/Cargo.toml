@@ -27,6 +27,6 @@ graphql-ws-client = { version = "0.4", default-features = false, features = ["as
 async-tungstenite = { version = "0.20.0", features = ["tokio-runtime"] }
 urlencoding = "2"
 unicode-width = "0.1"
-rand = "0.8"
+rand = "0.9"
 regex = "1"
 maplit = "1"
