@@ -32,14 +32,14 @@ ad4m-executor = { path = "../rust-executor", version="0.10.1-release-candidate-2
 anyhow = "1.0.65"
 clap = { version = "4.0.8", features = ["derive"] }
 futures = "0.3"
-tokio = { version = "1.25.0", features = ["full"] }
+tokio = { version = "1.43.1", features = ["full"] }
 rustyline = "10"
 dirs = "4"
 chrono = { version = "0.4.38", features = ["serde"] }
 serde_json = "1"
 urlencoding = "2"
 unicode-width = "0.1"
-rand = "0.8"
+rand = "0.9"
 regex = "1"
 serde = { version = "1.0", features = ["derive"] }
 colour = "0.7.0"
