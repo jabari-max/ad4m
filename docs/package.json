@@ -10,7 +10,7 @@
     "typedoc": "typedoc --options typedoc.json ../core/src"
   },
   "dependencies": {
-    "next": "^13.0.6",
+    "next": "^15.5.18",
     "nextra": "latest",
     "nextra-theme-docs": "latest",
     "react": "^18.2.0",
